@@ -13,7 +13,7 @@ export default function ContactPage() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     // Handle form submission here
-    alert('Thank you for your message! We\'ll get back to you soon.');
+    alert('Thank you for your message! We&apos;ll get back to you soon.');
     setFormData({ name: '', email: '', phone: '', message: '' });
   };
 
@@ -32,7 +32,7 @@ export default function ContactPage() {
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-4">Contact Us</h1>
             <p className="text-xl text-green-100 max-w-2xl mx-auto">
-              We'd love to hear from you! Visit us, call us, or send us a message
+              We&apos;d love to hear from you! Visit us, call us, or send us a message
             </p>
           </div>
         </div>

@@ -21,16 +21,16 @@ export default function AboutPage() {
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
                 VietRoll began as a dream in the heart of Little Saigon, where our founder, Mrs. Nguyen, 
-                brought her grandmother's cherished egg roll recipes from Vietnam to America in 1985. 
+                brought her grandmother&apos;s cherished egg roll recipes from Vietnam to America in 1985. 
                 What started as a small family kitchen has grown into a beloved local institution.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                For nearly four decades, we've been committed to preserving the authentic taste of 
-                Vietnamese cuisine while adapting to our community's diverse palate. Every egg roll 
+                For nearly four decades, we&apos;ve been committed to preserving the authentic taste of 
+                Vietnamese cuisine while adapting to our community&apos;s diverse palate. Every egg roll 
                 is still made by hand, using the same traditional techniques passed down through generations.
               </p>
               <p className="text-lg text-gray-600">
-                Today, VietRoll continues to be family-owned and operated, with Mrs. Nguyen's children 
+                Today, VietRoll continues to be family-owned and operated, with Mrs. Nguyen&apos;s children 
                 and grandchildren carrying on the tradition of excellence in Vietnamese cooking.
               </p>
             </div>
@@ -80,7 +80,7 @@ export default function AboutPage() {
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-4">Family Love</h3>
               <p className="text-gray-600">
-                Every dish is prepared with the same care and attention we'd give to our own family, 
+                Every dish is prepared with the same care and attention we&apos;d give to our own family, 
                 because our customers are part of our extended family.
               </p>
             </div>
@@ -94,7 +94,7 @@ export default function AboutPage() {
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Meet Our Team</h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-              The passionate people behind VietRoll's delicious egg rolls
+              The passionate people behind VietRoll&apos;s delicious egg rolls
             </p>
           </div>
 
@@ -118,7 +118,7 @@ export default function AboutPage() {
               <h3 className="text-xl font-semibold text-gray-900 mb-2">David Nguyen</h3>
               <p className="text-orange-600 font-medium mb-3">Kitchen Manager</p>
               <p className="text-gray-600 text-sm">
-                Mrs. Nguyen's son, David oversees daily operations and maintains the quality standards 
+                Mrs. Nguyen&apos;s son, David oversees daily operations and maintains the quality standards 
                 that have made VietRoll a local favorite.
               </p>
             </div>
@@ -130,7 +130,7 @@ export default function AboutPage() {
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Sarah Nguyen</h3>
               <p className="text-orange-600 font-medium mb-3">Customer Relations</p>
               <p className="text-gray-600 text-sm">
-                The friendly face you'll often see at the front, Sarah ensures every customer 
+                The friendly face you&apos;ll often see at the front, Sarah ensures every customer 
                 feels welcomed and leaves with a smile.
               </p>
             </div>
